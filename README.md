@@ -2,6 +2,11 @@
 
 <p align="center"><b><i>A compact C shell experiment for 42 exam practice.</i></b></p>
 
+<p align="center"><img src="docs/assets/demo.png" alt="Actual pipeline and command separator demonstration." width="760"></p>
+
+*Actual pipeline and command separator demonstration. Terminal transcript rendered as PNG.*
+
+
 Single-file implementation exploring `fork`, `execve`, pipes, `dup2`, process waiting and a built-in `cd`. It takes commands as arguments rather than providing an interactive prompt.
 
 ## Compile
