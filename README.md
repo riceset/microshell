@@ -12,10 +12,21 @@ cd microshell
 cc -Wall -Wextra micro.c -o microshell
 ```
 
-Example:
+## Example: pipes and command separators
 
 ```sh
-./microshell /bin/echo hello
+./microshell /bin/echo 'hello from microshell' '|' \
+  /usr/bin/tr 'a-z' 'A-Z' ';' /bin/echo 'done'
 ```
+
+Actual output:
+
+```text
+HELLO FROM MICROSHELL
+done
+```
+
+The pipe and semicolon are quoted so the parent shell passes them as arguments to microshell.
+
 
 This is historical exam practice, not a complete or production-ready shell. The implementation is in [micro.c](micro.c).
